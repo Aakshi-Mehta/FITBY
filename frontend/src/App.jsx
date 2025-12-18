@@ -23,6 +23,7 @@ import Settings from "./components/UserProfile/Settings";
 import ManageBlogs from "./components/UserProfile/ManageBlogs";
 import Leaderboard from './pages/Leaderboard';
 import ChangePassword from './components/UserProfile/ChangePassword';
+import TargetForm from './components/TargetForm';
 
 
 
@@ -46,9 +47,10 @@ const AppContent = () => {
         <Route path='/admin' element={<AdminForm />} />
         <Route path="/leaderboard" element={<Leaderboard />} />
         <Route path="/change-password" element={<ChangePassword />} />
+        <Route path="/target" element={<TargetForm />} />
 
-  {/* New Diet Plan Page */}
-  <Route path="/diet-plan" element={<DietPlanPage />} />
+        
+        <Route path="/diet-plan" element={<DietPlanPage />} />
 
         {/* Profile layout and nested routes */}
         <Route path="/profile" element={<DashboardLayout />}>
