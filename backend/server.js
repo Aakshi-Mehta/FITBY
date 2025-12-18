@@ -14,6 +14,9 @@ const workoutRoutes = require("./routes/workoutRoutes");
 const aiDietPlanRoutes = require("./routes/aiDietPlanRoutes");
 const chatRoutes = require("./routes/chatRoutes");
 const paymentRoute = require("./routes/payment");
+const targetRoutes = require("./routes/target");
+
+
 
 const app = express();
 const PORT = process.env.PORT || 5000;
@@ -42,6 +45,8 @@ app.use("/api/workouts", workoutRoutes);
 app.use("/api/orkes-diet", aiDietPlanRoutes);
 app.use("/api/chat", chatRoutes);
 app.use("/api/personalized-trainer", paymentRoute);
+app.use("/api/target", targetRoutes);  
+
 
 // ---------------------- REACT FRONTEND ----------------------
 if (process.env.NODE_ENV === "production") {
